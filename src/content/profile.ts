@@ -11,7 +11,7 @@ export const profile: Profile = {
   icon,
   iconAlt: '本人を描いたイラスト（自作）',
   positions: ['DTMサークルSoundCreate : 代表', '未来大ボーカロイド同好会 : 副代表', '公立はこだて未来大学DJサークル : 副代表', "Mariners' Conference : 副代表"],
-  awards: ['P2HACKS2025 Pre-PBL部門 最優秀賞', 'P2HACKS2025 Pre-PBL部門 企業賞(Fenrir賞)'],
+  awards: ['P2HACKS2026 Pre-PBL部門 サイバーエージェント賞','P2HACKS2025 Pre-PBL部門 最優秀賞', 'P2HACKS2025 Pre-PBL部門 フェンリル賞'],
   skills: [
     { group: 'デザイン', items: ['Figma', 'Adobe Illustrator', 'Adobe InDesign'] },
     { group: '実装', items: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'Next.js', 'Vite', 'Tailwind CSS'] },
