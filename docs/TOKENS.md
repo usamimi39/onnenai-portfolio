@@ -157,10 +157,10 @@ Figma の spacing と同じ数字だけを使う: **1 / 2 / 3 / 4 / 6 / 8 / 12 /
 
 ## 動き・サイズ
 
-| クラス                                                                              | 読む変数                  |
-| ----------------------------------------------------------------------------------- | ------------------------- |
-| `ease-out`                                                                          | `--ease-standard`         |
-| `transition-colors` `transition-opacity` `transition-shadow` `transition-transform` | （プロパティ指定のみ）    |
+| クラス                                                                                 | 読む変数                  |
+| -------------------------------------------------------------------------------------- | ------------------------- |
+| `ease-out`                                                                             | `--ease-standard`         |
+| `transition-colors` `transition-opacity` `transition-shadow` `transition-transform`    | （プロパティ指定のみ）    |
 | `size-sm` / `size-md` / `size-lg`（幅と高さを同時に決める。`h-md` などは生成されない） | `--size-element-sm/md/lg` |
 
 > アニメーションは Figma に指示があるものだけ（CLAUDE.md）。

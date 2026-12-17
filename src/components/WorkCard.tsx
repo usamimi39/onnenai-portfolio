@@ -5,8 +5,8 @@ import { Heading } from '@astryxdesign/core/Heading'
 import { HStack } from '@astryxdesign/core/HStack'
 import { Text } from '@astryxdesign/core/Text'
 import { VStack } from '@astryxdesign/core/VStack'
-import {  workYears } from '../content/types'
-import type {Work} from '../content/types';
+import { workYears } from '../content/types'
+import type { Work } from '../content/types'
 import { Tag } from './Tag'
 
 type WorkCardProps = {
