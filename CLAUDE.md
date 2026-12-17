@@ -24,6 +24,7 @@ Usamiの個人ポートフォリオ。React + Vite + TanStack Router のSPA。�
 9. **TanStack Start 移行を妨げない。** モジュールのトップレベルで `window` `document` `localStorage` に触らない。データは loader で用意する。
 
 ## Astryx まわりの注意
+
 - `src/styles/globals.css` は `src/main.tsx` の1行目で import する。レイヤー順（SPEC 4.3）を崩さない。崩れてもエラーは出ないので、変更したら画面で確認する
 - ダークモードは Astryx の `<Theme>` に任せる。別の仕組みを足さない
 - Astryx のパッケージはバージョン固定で、全部同じリリースにそろえる。勝手に上げない
@@ -31,6 +32,7 @@ Usamiの個人ポートフォリオ。React + Vite + TanStack Router のSPA。�
 - Astryx CLI が生成したエージェント向けドキュメントは `docs/astryx-agent.md`。Astryx の書き方で迷ったらそこと `pnpm exec astryx docs` を見る。init のたびに上書きされるので編集しない
 
 ## Figmaに指示がない限りやらないこと（AIっぽさの典型）
+
 - 全大文字のラベル、見出しの上の小さな飾りラベル、内容が順序でないのに付ける 01/02/03
 - 見出しの一語だけ色や太さを変える
 - カードに影やグラデーションを付ける（このサイトのカードは境界線だけ）
@@ -38,6 +40,7 @@ Usamiの個人ポートフォリオ。React + Vite + TanStack Router のSPA。�
 - セクションごとのフェードイン・スライドアップ、全カードのホバーアニメーション
 
 ## コマンド
+
 - `pnpm dev` 開発サーバー
 - `pnpm check` 型チェック + lint + `scripts/token-guard.sh` + `astryx doctor`（設定の健康診断。警告は通り、エラーのときだけ止まる）
 - `pnpm build` ビルド（`dist/`）
@@ -46,10 +49,12 @@ Usamiの個人ポートフォリオ。React + Vite + TanStack Router のSPA。�
 変更のたびに `pnpm check` と `pnpm build` を通してから報告する。
 
 ## 技術メモ
+
 - TanStack Router はファイルベース（`@tanstack/router-plugin/vite`）。`routeTree.gen.ts` は手で編集しない
 - API はインストールしたバージョンの公式ドキュメントで確認してから使う
 - フォントは `gen-interface-jp` をnpmからセルフホスト。ウェイトを勝手に増やさない
 - 配信は Workers Static Assets（`not_found_handling: "single-page-application"`）
 
 ## Astryx エージェント向けドキュメント
+
 @docs/astryx-agent.md
