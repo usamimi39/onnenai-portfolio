@@ -6,10 +6,27 @@ import thmic02thum from '../assets/works/thmic02.jpg'
 import universethum from '../assets/works/universe.jpg'
 import devhubthum from '../assets/works/devhub.png'
 import funlt2026 from '../assets/works/funlt26.png'
+import alterneko from '../assets/works/alterneko.png'
 import type { Work } from './types'
 
 // チーム・公的な制作（SPEC 3.2）
 export const works: Work[] = [
+  {
+    id: 'works-p2hacks2026',
+    title: 'P2HACKS 2026「Alterneko」の制作',
+    summary:
+      'P2HACKS 2026にてチーム「もふもふすてっぷ」として参加し、Pre-PBL部門においてサイバーエージェント賞をいただきました。',
+    thumbnail: alterneko,
+    thumbnailAlt: 'alterneko紹介スライドの表紙',
+    year: 2026,
+    roles: ['PM', 'エンジニア', 'ハッカソン'],
+    order: 10,
+    featured: true,
+    links: [
+      { label: 'ブログを見る', href: 'https://youtu.be/m6ntC_12vh0' },
+      { label: 'GitHub', href: 'https://github.com/mofumofupop/alterneko' },
+    ],
+  },
   {
     id: 'works-jphacks2026',
     title: 'JPHACKS 2026「Fllooat」の制作',
@@ -49,7 +66,7 @@ export const works: Work[] = [
     id: 'works-futureclastar2026',
     title: '「FUTURE CLASTAR 2026」企画運営',
     summary:
-      'ボーカロイド同好会の主催するバーチャルライブの企画運営、制作を行いました。',
+      'ボーカロイド同好会の主催するバーチャルライブの企画運営、制作を行いました。LPページ制作、3DCG・モーションキャプチャ技術研究をしました。',
     thumbnail: futureclastarthum,
     thumbnailAlt:
       '虹色の照明に照らされたライブ会場のホールと、客席に向けて設置されたスピーカー',
@@ -71,12 +88,18 @@ export const works: Work[] = [
     year: 2026,
     roles: ['運営', 'ノベルティ制作'],
     order: 40,
-    links: [],
+    links: [
+      {
+        label: 'ブログを見る',
+        href: 'https://blog.onnenai.cc/blog/2026-06-30/',
+      },
+    ],
   },
   {
     id: 'works-soundcreateweb',
     title: 'SoundCreate公式Webサイトの制作',
-    summary: 'DTMサークルSoundCreateの公式Webサイトを制作しました。',
+    summary:
+      'DTMサークルSoundCreateの公式Webサイトを制作しました。メンバー紹介、サークル主催のリリース一覧、ニュース機能を備えています。',
     thumbnail: soundcreatewebthum,
     thumbnailAlt:
       'SoundCreate公式Webサイトのトップページ。ヘッドホンを着けた紫髪の女の子のイラストが大きく配置されている',
@@ -113,7 +136,7 @@ export const works: Work[] = [
     id: 'works-p2hacks2025',
     title: "P2HACKS 2025「U'n'iverse」の制作",
     summary:
-      'P2HACKS 2025 にてチーム「もふもふぽっぷ」として参加しまし、最優秀賞・企業賞をいただきました。PM・フロントエンドを担当しました。',
+      'P2HACKS 2025 にてチーム「もふもふぽっぷ」として参加し、最優秀賞・企業賞をいただきました。PM・フロントエンドを担当しました。',
     thumbnail: universethum,
     thumbnailAlt:
       "U'n'iverseの紹介画像。スマートフォン2台にデジタル名刺とQRコードの画面が表示され、「名刺交換を気軽に、もっと。」のキャッチコピーが添えられている",
@@ -129,13 +152,18 @@ export const works: Work[] = [
     id: 'works-devhub',
     title: '高度ICT演習「FUN Developers Hub」での活動',
     summary:
-      '高度ICT演習「FUN Developers Hub」にてWebフロントエンドを担当しています。Web開発の基礎から、チーム開発の手法まで、エンジニアリングの基礎を学びました。',
+      '高度ICT演習「FUN Developers Hub」にてWebフロントエンドを担当しています。Web開発の基礎から、チーム開発の手法まで、エンジニアリングの基礎を学んでいます。',
     thumbnail: devhubthum,
     thumbnailAlt:
       'FUN Developers Hubのプロフィールページ。ポスター発表の写真をヘッダーに、水色のタイル状のロゴとサービス名が並んでいる',
     year: [2025, 2026],
     roles: ['Web制作', 'フロントエンド', '高度ICT演習'],
     order: 80,
-    links: [],
+    links: [
+      {
+        label: 'サイトを見る',
+        href: 'https://devhub.c.fun.ac.jp/advent-calendars',
+      },
+    ],
   },
 ]

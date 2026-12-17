@@ -4,7 +4,6 @@ import { Icon } from '@astryxdesign/core/Icon'
 import { IconButton } from '@astryxdesign/core/IconButton'
 import { Link } from '@astryxdesign/core/Link'
 import { MobileNav } from '@astryxdesign/core/MobileNav'
-import { Text } from '@astryxdesign/core/Text'
 import { VStack } from '@astryxdesign/core/VStack'
 import logoIcon from '../assets/profile/usagi_icon.png'
 import { site } from '../content/site'
@@ -20,34 +19,21 @@ const nav: { to: FileRouteTypes['to']; label: string }[] = [
 ]
 
 // Figma: Header（Style=Classic）と Header/Mobile。md 未満はナビをメニューボタンから開く
-// 画面上部に固定する（中身とフッターだけがスクロールする）
-// ロゴは favicon と同じうさぎのアイコン＋サイト名。アイコンは隣の文字と同じ内容なので alt は空（読み上げが二重にならないように）
+// ロゴは favicon と同じうさぎのアイコンだけ。リンクの名前になるので alt にサイト名を入れる
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   return (
-    <header className="sticky top-0 z-10 border-b border-border bg-body">
+    <header>
       <Container>
         <HStack justify="between" align="center" className="py-2">
           <Link href="/" color="primary" className="no-underline">
             <HStack as="span" align="center" gap={2}>
-              <img src={logoIcon} alt="" className="size-md md:size-lg" />
-              <Text
-                type="body"
-                weight="medium"
-                color="inherit"
-                className="md:hidden"
-              >
-                {site.name}
-              </Text>
-              <Text
-                size="2xl"
-                weight="medium"
-                color="inherit"
-                className="hidden md:inline"
-              >
-                {site.name}
-              </Text>
+              <img
+                src={logoIcon}
+                alt={site.name}
+                className="size-md md:size-lg"
+              />
             </HStack>
           </Link>
 
