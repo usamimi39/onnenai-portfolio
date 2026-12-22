@@ -23,7 +23,10 @@ export const works: Work[] = [
     order: 10,
     featured: true,
     links: [
-      { label: 'ブログを見る', href: 'https://blog.onnenai.cc/blog/2026-12-18/' },
+      {
+        label: 'ブログを見る',
+        href: 'https://blog.onnenai.cc/blog/2026-12-18/',
+      },
       { label: 'GitHub', href: 'https://github.com/mofumofupop/alterneko' },
     ],
   },
